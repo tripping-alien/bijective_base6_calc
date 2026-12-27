@@ -10,8 +10,8 @@ android {
         applicationId "net.smalltalkapps.base6"
         minSdk 24
         targetSdk 36
-        versionCode 13
-        versionName "Octa"
+        versionCode 14
+        versionName "Senary"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
