@@ -41,8 +41,21 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         EdgeToEdge.enable(this, SystemBarStyle.dark(Color.TRANSPARENT), SystemBarStyle.dark(Color.TRANSPARENT));
         super.onCreate(savedInstanceState);
-        new RateHelper(this).notifyAppLaunch();
+        RateHelper rateHelper = new RateHelper(this);
+        rateHelper.notifyAppLaunch();
         setContentView(R.layout.activity_main);
+
+        com.google.android.material.appbar.MaterialToolbar topToolbar = findViewById(R.id.topToolbar);
+        if (topToolbar != null) {
+            topToolbar.inflateMenu(R.menu.menu_rate_us);
+            topToolbar.setOnMenuItemClickListener(item -> {
+                if (item.getItemId() == R.id.action_rate_us) {
+                    rateHelper.launchDirectly();
+                    return true;
+                }
+                return false;
+            });
+        }
 
         View coordinator = findViewById(R.id.coordinatorLayout);
         View appBar = findViewById(R.id.appBarLayout);
