@@ -186,6 +186,7 @@
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <canvas id="background-animation"></canvas>
 
     <!-- Settings Floating Action Button -->
@@ -197,7 +198,7 @@
         </svg>
     </button>
 
-    <main class="container my-4">
+    <main id="main-content" tabindex="-1" class="container my-4">
         <!-- Brand Header -->
         <header class="text-center brand-header">
             <div class="brand-badge">
@@ -298,7 +299,7 @@
                                 <button type="button" class="keypad-btn" data-digit="5">5</button>
                                 <button type="button" class="keypad-btn" data-digit="6">6</button>
                                 <button type="button" class="keypad-btn action-btn" data-action="backspace"
-                                    title="Backspace">⌫</button>
+                                    title="Backspace" aria-label="Backspace">⌫</button>
                                 <button type="button" class="keypad-btn action-btn" data-action="clear"
                                     title="Clear">C</button>
                             </div>
@@ -539,7 +540,7 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title" id="settingsModalLabel" data-i18n="settingsTitle">Settings</h5>
+                    <h2 class="modal-title h5" id="settingsModalLabel" data-i18n="settingsTitle">Settings</h2>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">

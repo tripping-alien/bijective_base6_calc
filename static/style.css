@@ -431,7 +431,41 @@ body {
     color: var(--text-color);
     border-color: var(--input-focus-border);
     box-shadow: 0 0 0 3px var(--input-focus-glow);
-    outline: none;
+    outline: 2px solid transparent;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--input-focus-border, #60a5fa);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 10000;
+    padding: 0.65rem 1rem;
+    background: #111827;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+    left: 0;
+    outline: 2px solid #60a5fa;
+    outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
 
 .form-control::placeholder {
