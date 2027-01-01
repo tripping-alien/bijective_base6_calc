@@ -124,19 +124,6 @@ def from_bijective_base6(s: str) -> int:
         val = val * 6 + digit
     return val
 ```
-
-### 3. Bijective Column Addition
-
-When adding digits column-by-column with a carry:
-
-$$\text{digit} = ((d_1 + d_2 + \text{carry} - 1) \pmod 6) + 1$$
-
-$$\text{new\_carry} = \left\lfloor \frac{(d_1 + d_2) + \text{carry} - 1}{6} \right\rfloor$$
-
-### 4. Bijective Column Subtraction
-
-When borrowing from an adjacent column in bijective base-6, borrow a value of **6** (rather than 10). If digit $d_1 < d_2$, decrement the next column by 1 and compute $(d_1 + 6) - d_2$.
-
 ---
 
 ## 🌐 Internationalization (8 Languages)
