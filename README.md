@@ -131,7 +131,7 @@ When adding digits column-by-column with a carry:
 
 $$\text{digit} = ((d_1 + d_2 + \text{carry} - 1) \pmod 6) + 1$$
 
-$$\text{new\_carry} = \left\lfloor \frac{d_1 + d_2 + \text{carry} - 1}{6} \right\rfloor$$
+$$\text{new\_carry} = \left\lfloor \frac{(d_1 + d_2) + \text{carry} - 1}{6} \right\rfloor$$
 
 ### 4. Bijective Column Subtraction
 
