@@ -1,5 +1,5 @@
-// Bijective Base-6 Calculator Service Worker (v1) — full offline PWA support
-const CACHE_NAME = 'base6-offline-v1';
+// Bijective Base-6 Calculator Service Worker (v2) — full offline PWA support
+const CACHE_NAME = 'base6-offline-v2';
 
 const PRECACHE_LOCAL = [
   './',

@@ -18,6 +18,7 @@
     --text-color-muted: #94a3b8;
     --text-dim: #64748b;
     --header-color: #ffffff;
+    --bs-secondary-color: #ffffff;
     
     --accent-primary: #6366f1;
     --accent-secondary: #8b5cf6;
@@ -66,6 +67,7 @@
     --text-color-muted: #475569;
     --text-dim: #94a3b8;
     --header-color: #0f172a;
+    --bs-secondary-color: var(--text-color-muted);
     
     --accent-primary: #4f46e5;
     --accent-secondary: #7c3aed;
@@ -244,6 +246,10 @@ body {
 
 [data-theme="dark"] .btn-close {
     filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-theme="dark"] .text-muted {
+    color: #ffffff !important;
 }
 
 [data-theme="light"] .btn-close {
